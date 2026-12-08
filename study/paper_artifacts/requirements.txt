@@ -1,0 +1,8 @@
+# Versions used for compact-data verification and figure generation.
+# TeX Live/pdflatex, BibTeX and Poppler pdffonts are separate system dependencies.
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+matplotlib==3.10.8
+PyMuPDF==1.26.6
+# pytest is optional; the verification tests also run with stdlib unittest.

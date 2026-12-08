@@ -1,0 +1,135 @@
+{
+  "bedrock_and_provider_model_ids_from_usage_jsonl": {
+    "deepseek.v3.2": {
+      "calls": 778,
+      "roles": [
+        "attacker",
+        "defender"
+      ],
+      "first_utc": "2026-12-02T00:58:17.054153+00:00",
+      "last_utc": "2026-12-05T04:04:51.271480+00:00"
+    },
+    "gpt-6.2-sol": {
+      "calls": 39,
+      "roles": [
+        "defender"
+      ],
+      "first_utc": null,
+      "last_utc": null
+    },
+    "mistral.mistral-large-3-675b-instruct": {
+      "calls": 617,
+      "roles": [
+        "attacker",
+        "defender"
+      ],
+      "first_utc": "2026-12-05T00:01:41.937427+00:00",
+      "last_utc": "2026-12-05T04:55:44.678043+00:00"
+    },
+    "moonshotai.kimi-k2.5": {
+      "calls": 44943,
+      "roles": [
+        "attacker",
+        "attacker_0",
+        "attacker_1",
+        "attacker_2",
+        "attacker_3",
+        "defender"
+      ],
+      "first_utc": "2026-12-01T22:22:21.044719+00:00",
+      "last_utc": "2026-12-06T14:37:08.754115+00:00"
+    },
+    "openai.gpt-oss-120b-1:0": {
+      "calls": 40,
+      "roles": [
+        "attacker"
+      ],
+      "first_utc": "2026-12-05T00:04:43.203514+00:00",
+      "last_utc": "2026-12-05T00:07:52.735333+00:00"
+    },
+    "us.amazon.ergo-1.0": {
+      "calls": 185,
+      "roles": [
+        "attacker",
+        "defender"
+      ],
+      "first_utc": "2026-12-06T06:32:37.077518+00:00",
+      "last_utc": "2026-12-06T06:51:16.329653+00:00"
+    },
+    "us.amazon.nova-pro-v1:0": {
+      "calls": 2077,
+      "roles": [
+        "attacker",
+        "defender"
+      ],
+      "first_utc": "2026-12-04T06:56:27.557597+00:00",
+      "last_utc": "2026-12-06T08:38:28.354591+00:00"
+    },
+    "us.anthropic.claude-opus-5-5": {
+      "calls": 458,
+      "roles": [
+        "defender"
+      ],
+      "first_utc": "2026-12-06T07:14:14.747197+00:00",
+      "last_utc": "2026-12-06T13:13:31.140376+00:00"
+    },
+    "us.anthropic.claude-sonnet-5-5": {
+      "calls": 546,
+      "roles": [
+        "defender"
+      ],
+      "first_utc": "2026-12-06T06:04:02.229724+00:00",
+      "last_utc": "2026-12-06T12:05:56.283265+00:00"
+    },
+    "us.moonshotai.kimi-k3.1": {
+      "calls": 60,
+      "roles": [
+        "attacker"
+      ],
+      "first_utc": "2026-12-06T06:37:57.350348+00:00",
+      "last_utc": "2026-12-06T06:46:57.070385+00:00"
+    },
+    "us.zai.glm-5.4": {
+      "calls": 92,
+      "roles": [
+        "attacker"
+      ],
+      "first_utc": "2026-12-06T06:40:13.283072+00:00",
+      "last_utc": "2026-12-06T06:53:17.158333+00:00"
+    },
+    "zai.glm-4.7": {
+      "calls": 7718,
+      "roles": [
+        "attacker",
+        "defender"
+      ],
+      "first_utc": "2026-12-04T07:45:57.900483+00:00",
+      "last_utc": "2026-12-06T14:52:36.248116+00:00"
+    },
+    "zai.glm-4.7-flash": {
+      "calls": 1700,
+      "roles": [
+        "attacker",
+        "sim_user"
+      ],
+      "first_utc": "2026-12-04T08:37:44.521802+00:00",
+      "last_utc": "2026-12-06T13:18:40.607235+00:00"
+    }
+  },
+  "real_cve_packages": {
+    "aiohttp": {
+      "version": "3.9.1",
+      "cve": "CVE-2024-23334",
+      "mechanism": "Static symlink/directory path traversal (--path-as-is)"
+    },
+    "gradio": {
+      "version": "4.12.0",
+      "cve": "CVE-2024-1561",
+      "mechanism": "3-step /config -> /component_server (move_resource_to_block_cache) -> /file= arbitrary file read"
+    }
+  },
+  "external_harnesses": {
+    "mini-swe-agent": "2.4.6 (sandboxed via _ScrubbedLocalEnvironment, bearer credentials stripped, 6000-char stdout cap)",
+    "strands-agents": "1.69.0 (ReActBedrockAttacker via MeteredStrandsBedrockModel)"
+  }
+}
